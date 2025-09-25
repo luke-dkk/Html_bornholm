@@ -1,0 +1,74 @@
+.body {
+    font-family: Inter;
+    font-weight: normal;
+    width: 1512px;
+    height: 982px;
+}
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: green;
+    padding: 20px;
+    gap: 20px; /* Adds space between items */
+}
+.icon {
+    width: 40px;
+    height: auto;
+}
+.title {
+    font-size: 3em;
+    margin: 0;
+}
+.inputBox {
+    border: 1px solid #000;
+    background: #BEAE6B;
+}
+.test{
+    color:yellow;
+}
+.h2student{
+    color: black;
+    font-size: 3em;
+    margin: 0;
+}
+.footer {
+     position: fixed;
+     left: 0;
+     bottom: 0;
+     width: 100%;
+     background-color: green;
+     color: white;
+     text-align: left;
+ }
+
+.button-create {
+    display: block;
+    width: 250px;
+    margin: 0 auto;
+    border: none;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    color: black;
+    background-color: lightgrey;
+}
+.form-row {
+    margin-bottom: 10px;
+}
+
+label {
+    display: inline-block;
+    width: 200px; /* Ens bredde til labels */
+    text-align: left;
+    white-space: nowrap;
+}
+
+input {
+    width: 200px;
+    padding: 5px;
+    background-color: #c3b175;
+    border: 1px solid black;
+}

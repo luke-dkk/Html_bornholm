@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="../Style_css/style.css" />
+</head>
+<body>
+    <div class="header">
+        <a href="../index.html">
+            <img src="../pictures/home.png" alt="HOME" class="icon">
+        </a>
+        <h1 class="h2student">Carpool Student</h1>
+        <img src="../pictures/student.png" alt="HOME" class="icon">
+    </div>
+<br>
+    <h1 style="text-align: center;">Velkommen til carpool Student. Har kan du vælge et tidspunkt for afhentning.</h1>
+<br>
+<br>
+<br>
+
+    <form>
+        <div class="form-row">
+            <label for="fname">Fornavn:</label>
+            <input type="text" id="fname" name="fname">
+        </div>
+
+        <div class="form-row">
+            <label for="lname">Efternavn:</label>
+            <input type="text" id="lname" name="lname">
+        </div>
+    </form>
+
+    <br>
+    <br>
+
+    Vælg destination:<br>
+    <select name="destination">
+        <option value = "Allinge">Allinge</option>
+        <option value = "Tejn">Tejn</option>
+        <option value = "Gudhjem">Gudhjem</option>
+        <option value = "Svaneke">svaneke</option>
+        <option value = "Nexø">Nexø</option>
+        <option value = "Rønne">Rønne</option>
+
+    </select>
+
+    <br>
+    <br>
+    <p> Vælg afgang:</p><br>
+    <select name="destination">
+        <option value = "Allinge">Allinge</option>
+        <option value = "Tejn">Tejn</option>
+        <option value = "Gudhjem">Gudhjem</option>
+        <option value = "Svaneke">svaneke</option>
+        <option value = "Nexø">Nexø</option>
+        <option value = "Rønne">Rønne</option>
+    </select>
+
+    <br><br>
+
+
+    <form action="/action_page.php">
+        <div class="form-row">
+            <label class="label" for="appt">Vælg tidspunkt:</label>
+            <input type="time" id="appt" name="appt">
+        </div>
+    </form>
+
+    <br>
+    <br>
+
+
+    <form action="/action_page.php">
+        <div>
+        <label for="Afhentningstidspunkt">Afhentningstidspunkt:</label>
+        <input type="date" id="Afhentningstidspunkt" name="Afhentningstidspunkt">
+        </div>
+    </form>
+
+    <a href="../Student/student_end_Screen.html">
+        <button class="button-create" type="button">Book aftale</button>
+    </a>
+    <img class="icon" src="../pictures/back.png" alt="BACK">
+
+
+    <footer>
+        <div class="footer">
+            <p>Bornholms regionskommune <br>
+                tlf: 33663366<br>
+                e:mail: bornholm@bhr.dk</p>
+        </div>
+    </footer>
+</body>
+</html>
